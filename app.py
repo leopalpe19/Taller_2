@@ -9,6 +9,7 @@ import datetime as dt
 
 # Prueba de comentario para verificar cambios en la rama leonardo-viz
 # Nuevo cambio del codigo
+# Cambio para visualizar en el repositorio publicado local
 
 app = dash.Dash(
     __name__,
